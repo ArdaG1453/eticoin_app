@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "340731044636",
+    "project_id": "eticoincity",
+    "storage_bucket": "eticoincity.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:340731044636:android:bbdcc0f99837f638bb50d9",
+        "android_client_info": {
+          "package_name": "com.example.eticoin_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "340731044636-gd47bhdlmp6nc4d89cg3q69v1lu4684u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYXRLTPmzwLEvVpZxmNTthd8agkP4GbtA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "340731044636-gd47bhdlmp6nc4d89cg3q69v1lu4684u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

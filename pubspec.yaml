@@ -1,0 +1,42 @@
+name: eticoin_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI ve İkonlar
+  cupertino_icons: ^1.0.8
+
+  # Veritabanı (Yerel)
+  realm: ^20.2.0
+
+  # Firebase Servisleri (Buraya taşındı)
+  firebase_core: 2.32.0
+  cloud_firestore: ^4.13.4
+  firebase_auth: ^4.15.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Lint kuralları
+  flutter_lints: ^6.0.0
+
+  # Kod Üretim Araçları (Build Runner ve Realm Generator)
+  # Bu araçlar sadece geliştirme aşamasında kod üretmek için kullanılır.
+  build_runner: ^2.4.6
+  realm_generator: ^20.2.0
+
+flutter:
+  uses-material-design: true
+
+  # Asset ve font eklemek istersen aşağıyı aktif edebilirsin
+  # assets:
+  #   - assets/images/
